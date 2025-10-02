@@ -1,0 +1,34 @@
+﻿# Dependencies
+Backend/node_modules/
+fresh-groove/node_modules/
+
+# Builds and caches
+fresh-groove/dist/
+**/.vite/
+**/.next/
+**/.cache/
+**/.turbo/
+**/.parcel-cache/
+
+# Env and local config
+*.env
+*.env.*
+Backend/.env
+fresh-groove/.env
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+**/bun.lockb.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Misc
+coverage/
+**/.eslintcache
